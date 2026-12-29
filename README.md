@@ -1,3 +1,3 @@
 # Demo
 
-Current version: 1.0.0
+Current version: 1.0.1
